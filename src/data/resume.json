@@ -1,8 +1,8 @@
 {
   "name": "Eshwar Gajula",
-  "title": "AI Engineering · Software Engineering · Cybersecurity",
+  "title": "Software Product Engineering | AI Systems | Security Automation",
   "greeting": "> building useful systems with AI, automation, and security in mind.",
-  "summary": "Computer Science graduate focused on AI engineering, Python and TypeScript development, cybersecurity, and intelligent automation. Currently developing the ECHA ecosystem: an AI-agent runtime exploring local-LLM planning and controlled tool execution, alongside a Tauri/Rust and React desktop shell. Interested in clear permission boundaries, auditability, verification, practical security research, and dependable user-facing software.",
+  "summary": "Product-focused Computer Science graduate building end-to-end software across AI-enabled applications, desktop environments, and security automation. Focused on system architecture, TypeScript application engineering, LLM and tool integration, local-first software, and performance-conscious implementation. Comfortable owning delivery across technical design, implementation, integration, debugging, validation, and iterative improvement in lean product teams.",
   "phone": "+91-8639470630",
   "location": "Hyderabad, India",
   "about": {
@@ -441,27 +441,22 @@
       "role": "Web Designer Intern",
       "startDate": "2025-02",
       "endDate": "2025-10",
-      "description": "Developed and designed the official website for NationIn using Wix Studio, optimizing UX and site navigation. Worked on implementing interactive features and e-commerce functionality.",
+      "description": "",
       "highlights": [
-        "Developed and designed the official website for NationIn using Wix Studio, optimizing UX and site navigation",
-        "Designed an interactive hover animation for the services grid using custom JavaScript",
-        "Implemented dynamic sections such as Services Page, About Us, and Why Choose Us, improving user engagement by 35%",
-        "Worked on e-commerce functionality for purchasing project kits via an online payment system"
+        "Delivered website pages, dynamic sections, and interactive animations using Wix Studio and custom JavaScript, focusing on usability, navigation, and responsive behavior.",
+        "Contributed to a reported 35% improvement in user engagement while maintaining cross-browser compatibility and refining the website through iterative issue resolution."
       ]
     }
   ],
   "education": [
     {
       "institution": "SVS Group of Institutions",
-      "degree": "Bachelor of Technology",
+      "degree": "B.Tech",
       "field": "Computer Science & Engineering",
       "location": "Warangal",
       "startDate": "2020",
       "endDate": "2024",
-      "highlights": [
-        "Computer Science & Engineering",
-        "Focus on Software Development and AI/ML"
-      ]
+      "highlights": []
     }
   ],
   "certifications": [
@@ -644,6 +639,78 @@
         "Command palette for navigation and page discovery",
         "Project, case-study, skills, timeline, and resume routes",
         "Matrix background with reduced-motion and low-power behavior"
+      ]
+    }
+  ],
+  "technicalStack": [
+    {
+      "category": "Application Engineering",
+      "skills": ["TypeScript", "JavaScript", "React", "Next.js", "Vite", "Tauri", "Shadcn", "TanStack", "TypeBox", "Hono", "ElysiaJS"]
+    },
+    {
+      "category": "Backend & Integration",
+      "skills": ["Node.js ecosystem", "REST API design and integration", "Python", "Flask", "Service orchestration"]
+    },
+    {
+      "category": "AI & Agent Engineering",
+      "skills": ["OpenAI SDK", "Ollama", "OmniRoute", "LLM integration", "Model routing", "Tool calling", "Agent–tool orchestration"]
+    },
+    {
+      "category": "Systems & Runtime",
+      "skills": ["Rust", "Linux", "Bash", "Local-first application architecture", "Filesystem and terminal automation"]
+    },
+    {
+      "category": "Security Engineering",
+      "skills": ["Secure code review", "Vulnerability assessment", "SIEM", "Nmap", "Network reconnaissance", "HTTP security analysis"]
+    },
+    {
+      "category": "Data & Engineering Operations",
+      "skills": ["SQLite", "MySQL", "Git", "GitHub", "Docker", "CI/CD workflows", "Audit logging", "Verification and debugging"]
+    },
+    {
+      "category": "AI-Assisted Development",
+      "skills": ["OpenAI Codex", "ECHA", "Claude", "AI-assisted implementation", "Code analysis", "Debugging and iterative refactoring"]
+    }
+  ],
+  "resumeProjects": [
+    {
+      "id": "echa-agent",
+      "name": "ECHA Agent — Autonomous Engineering & Security Agent",
+      "context": "Active development",
+      "techStack": ["Python", "TypeScript", "Tauri", "React", "SQLite", "Ollama", "OmniRoute", "Docker"],
+      "highlights": [
+        "Architecting a local-first AI agent runtime with a modular tool registry and model-routing layer for engineering, research, and security workflows.",
+        "Building persistent conversation memory, file-analysis and research capabilities, and controlled tool execution with permission-aware actions, auditability, and verification checkpoints.",
+        "Applying AI-assisted implementation and debugging while retaining engineering review, testing, and validation within the development workflow."
+      ]
+    },
+    {
+      "id": "echa-shell",
+      "name": "ECHA Shell",
+      "context": "Modular Desktop Environment",
+      "techStack": ["Tauri", "React", "TypeScript", "Rust", "Vite"],
+      "githubUrl": "https://github.com/eshwar-gajula/ECHA-shell",
+      "highlights": [
+        "Developing a modular desktop workspace for ECHA system utilities, automation workflows, and security tools, with reusable UI modules and integration points for agent-driven operations.",
+        "Improving responsiveness and resource efficiency through lazy loading, icon caching, background scanning, and WebView resource management."
+      ]
+    },
+    {
+      "id": "network-vulnerability-scanner",
+      "name": "Automated Network Vulnerability Scanner",
+      "context": "Authorized lab assessment",
+      "techStack": ["Python", "Socket Programming", "Nmap", "Requests", "Linux"],
+      "highlights": [
+        "Built an authorized-lab assessment workflow for host discovery, port scanning, service enumeration, and preliminary vulnerability analysis; automated reconnaissance and structured findings for repeatable reviews."
+      ]
+    },
+    {
+      "id": "web-security-reconnaissance",
+      "name": "Web Security Reconnaissance Tool",
+      "context": "Authorized targets",
+      "techStack": ["Python", "Requests", "DNS", "HTTP/HTTPS", "Linux"],
+      "highlights": [
+        "Developed a modular collection of DNS, HTTP response, technology, and endpoint information from authorized targets, exporting structured JSON for security analysis."
       ]
     }
   ]

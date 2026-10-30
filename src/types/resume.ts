@@ -13,7 +13,7 @@ export interface Experience {
   role: string
   startDate: string
   endDate: string
-  description: string
+  description?: string
   highlights: string[]
 }
 
@@ -21,6 +21,7 @@ export interface Education {
   institution: string
   degree: string
   field: string
+  location?: string
   startDate: string
   endDate: string
   highlights: string[]
@@ -30,6 +31,20 @@ export interface Certification {
   name: string
   issuer: string
   date: string
+}
+
+export interface ResumeTechnicalStackGroup {
+  category: string
+  skills: string[]
+}
+
+export interface ResumeProject {
+  id: string
+  name: string
+  context: string
+  techStack: string[]
+  highlights: string[]
+  githubUrl?: string
 }
 
 export interface Project {
@@ -70,9 +85,11 @@ export interface ResumeData {
   thm: string
   about: About
   skills: Skill[]
+  technicalStack: ResumeTechnicalStackGroup[]
   experience: Experience[]
   education: Education[]
   certifications: Certification[]
+  resumeProjects: ResumeProject[]
   projects: Project[]
 }
 
