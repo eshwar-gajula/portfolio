@@ -1,7 +1,8 @@
-const DEFAULT_SITE_URL = "https://eshwar.xyz"
+const DEFAULT_SITE_URL = "https://eshwargajula.vercel.app"
 
 function normalizeSiteUrl(value: string) {
-  return value.replace(/\/$/, "")
+  const url = value.replace(/\/$/, "")
+  return /^https?:\/\/(?:www\.)?eshwar\.xyz$/i.test(url) ? DEFAULT_SITE_URL : url
 }
 
 export const siteConfig = {
