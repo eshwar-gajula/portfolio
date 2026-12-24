@@ -516,6 +516,44 @@
       ]
     },
     {
+      "id": "medintel",
+      "name": "MedIntel AI — Healthcare Document Intelligence",
+      "slug": "medintel",
+      "description": "A local-first PDF intelligence prototype using OCR, retrieval-augmented generation, and page citations to answer document questions.",
+      "longDescription": "MedIntel AI is an ongoing personal engineering prototype for healthcare document intelligence. A React dashboard uploads PDFs to a Python/FastAPI backend; a background worker extracts text with PyMuPDF and uses Tesseract OCR for scanned pages. PostgreSQL tracks extracted data and processing jobs, while ChromaDB indexes document passages for semantic retrieval. Retrieved passage text and the question are sent to a local Qwen model through Ollama. Answers include page citations or a not-found response when the document lacks supporting evidence. The prototype uses synthetic records and is not a clinical decision system.",
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "PostgreSQL",
+        "ChromaDB",
+        "PyMuPDF",
+        "Tesseract OCR",
+        "Ollama",
+        "Qwen",
+        "Pydantic"
+      ],
+      "category": "AI Engineering & Security",
+      "featured": true,
+      "demoUrl": null,
+      "githubUrl": null,
+      "extraLinks": [
+        {
+          "label": "MedIntel case study",
+          "url": "/case-studies/medintel"
+        }
+      ],
+      "status": "Personal prototype · Ongoing",
+      "image": "/assets/projects/project-placeholder.svg",
+      "highlights": [
+        "Processes text PDFs and scanned documents through background extraction and OCR",
+        "Chunks and indexes passages with page metadata for semantic retrieval",
+        "Generates source-grounded document answers using a local model and page citations",
+        "Supports editable, schema-validated extracted fields and human review before export",
+        "Returns a not-found response when supporting evidence is absent; synthetic records only"
+      ]
+    },
+    {
       "id": "echa-shell",
       "name": "ECHA Shell — Cybernetic Desktop Environment",
       "slug": "echa-shell",
@@ -719,3 +757,4 @@
     }
   ]
 }
+
